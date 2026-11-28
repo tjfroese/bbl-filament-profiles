@@ -1,5 +1,5 @@
 Filament Provider
 
 Following Filament Provider are available:
-* [DAS Filament](DAS Filament)
+* [DAS Filament](das-filament)
 * [prusament](prusament)
