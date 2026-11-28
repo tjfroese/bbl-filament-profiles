@@ -1,5 +1,5 @@
 # "DAS Filament" Filament
 
-Bambu Labs profiles for Prusament Filament
+Bambu Labs profiles for "DAS Filament" Filament
 
-Howto buy: [https://www.prusa3d.com/category/filament/](https://dasfilament.de/produkt-kategorie/petg/)
+Howto buy: [https://dasfilament.de/produkt-kategorie/petg/](https://dasfilament.de/produkt-kategorie/petg/)
