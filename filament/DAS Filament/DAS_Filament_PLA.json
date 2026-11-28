@@ -1,0 +1,57 @@
+{
+  "type": "filament",
+  "name": "DAS FILAMENT PLA",
+  "from": "User",
+  "instantiation": "true",
+  "is_custom_defined": "1",
+  "inherits": "",
+  "version": "1.9.0.21",
+
+  "filament_settings_id": ["DAS_FILAMENT_PLA_X2D"],
+  "filament_vendor": ["DAS FILAMENT"],
+  "filament_type": ["PLA"],
+  "filament_id": "DFPLA",
+  "filament_diameter": ["1.75"],
+  "filament_density": ["1.24"],
+  "filament_cost": ["16"],
+  "filament_flow_ratio": ["0.98"],
+  "filament_max_volumetric_speed": ["18"],
+  "filament_soluble": ["0"],
+
+  "nozzle_temperature": ["215"],
+  "nozzle_temperature_initial_layer": ["220"],
+  "nozzle_temperature_range_low": ["205"],
+  "nozzle_temperature_range_high": ["230"],
+
+  "cool_plate_temp": ["35"],
+  "cool_plate_temp_initial_layer": ["35"],
+  "eng_plate_temp": ["60"],
+  "eng_plate_temp_initial_layer": ["60"],
+
+  "hot_plate_temp": ["60"],
+  "hot_plate_temp_initial_layer": ["60"],
+
+  "textured_plate_temp": ["60"],
+  "textured_plate_temp_initial_layer": ["60"],
+
+  "fan_min_speed": ["80"],
+  "fan_max_speed": ["100"],
+
+  "overhang_fan_speed": ["100"],
+  "overhang_fan_threshold": ["25%"],
+
+  "full_fan_speed_layer": ["3"],
+  "fan_cooling_layer_time": ["100"],
+
+  "slow_down_layer_time": ["8"],
+  "slow_down_min_speed": ["20"],
+  "reduce_fan_stop_start_freq": ["1"],
+  "activate_air_filtration": ["0"],
+  "filament_start_gcode": ["; Filament gcode\n"],
+  "filament_end_gcode": ["; filament end gcode \n"],
+
+  "close_fan_the_first_x_layers": ["1"],
+  "filament_notes": "DAS Filament PLA. Url: https://dasfilament.de/produkt/pla-filament-175-mm-natur-1-kg/",
+  "compatible_printers": [],
+  "compatible_printers_condition": ""
+}
